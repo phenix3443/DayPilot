@@ -1,0 +1,12 @@
+{
+  "title": "DayPilot",
+  "description": "AI 驱动的个人时间管理工具 - 最小可行产品",
+  "navigation": {
+    "快速开始": "#quick-start",
+    "使用": "#usage",
+    "开发": "#development",
+    "文档": "#documentation",
+    "支持": "#support"
+  },
+  "badges": []
+}
